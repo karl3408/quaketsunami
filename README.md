@@ -250,5 +250,5 @@ epochs = 50            # [30, 50, 100]
 ---
 
 ⭐ 이 프로젝트가 도움이 되었다면 Star를 눌러주세요!
-### 이 파일은 ai의 도움으로 작성되었습니다.
+### 이 README 파일은 ai의 도움으로 작성되었습니다.
 **Made with ❤️ for learning and sharing knowledge**
